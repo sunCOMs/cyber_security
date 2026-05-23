@@ -10,8 +10,6 @@ from scapy.all import IP, ICMP, sr1
 
 # # else:
 # #     print(f"Host {host} is not online")
-#
-
 base_ip = sys.argv[1]
 start_range= sys.argv[2]
 end_range = sys.argv[3]

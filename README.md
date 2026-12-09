@@ -1,2 +1,1 @@
-New features are coming
-I will add the new feature later
+EDR SYSTEM IS ON THE MAIN BRANCH
